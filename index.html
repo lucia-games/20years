@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff5dc">
+  <title>Сладкий ноябрь · Л + Р</title>
+  <link rel="stylesheet" href="box.css">
+  <script src="filling.js" defer></script>
+  <script src="box.js" defer></script>
+</head>
+<body>
+  <main>
+    <section id="closed" aria-label="Закрытая коробка конфет">
+      <button id="lid" class="lid" aria-label="Открыть коробку «Сладкий ноябрь»">
+        
+        <span class="lidcopy">
+          <span class="monogram">
+            <img src="Оформление/инициалы.webp" alt="Л + Р">
+            <span class="equals">=</span>
+            <svg class="heart" viewBox="0 0 80 82" role="img" aria-label="сердце">
+              <path d="M39 73C33 65 4 51 5 29C6 11 27 9 37 28C40 2 68 1 73 20C79 40 52 67 39 73Z" fill="#fa7995" stroke="#6e3149" stroke-width="3.4" stroke-linejoin="round"/>
+              <path d="M49 20Q55 10 62 14" fill="none" stroke="#ffe6d9" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <img class="title" src="Оформление/название.webp" alt="Сладкий ноябрь">
+          <span class="subtitle">К 20-летию нашей свадьбы</span>
+        </span>
+        <span class="created">Создано 18 ноября 2006 года</span>
+      </button>
+      <button id="open" class="action">Открыть коробку <span aria-hidden="true">→</span></button>
+    </section>
+    <section id="opened" hidden aria-label="Открытая коробка конфет">
+      <div class="inlid">
+        <h1 tabindex="-1" id="greeting">Сегодня все конфеты — для тебя.</h1>
+        <p>С годовщиной, Чучанчик!</p>
+      </div>
+      <div class="tray"><div id="candies" class="candies"></div></div>
+      <div class="trayfoot"><button id="shut" class="plain">← Закрыть коробку</button><span id="count" aria-live="polite"></span></div>
+      <p id="coupon-status" role="status"></p>
+    </section>
+  </main>
+  <dialog id="surprise" aria-labelledby="sweet-title">
+    <article class="page">
+      <button class="cross" id="close" aria-label="Вернуться в коробку">×</button>
+      <span class="smallheart" aria-hidden="true">♡</span>
+      <h2 id="sweet-title"></h2><div id="blocks"></div>
+      <button id="back" class="action">← Вернуться в коробку</button>
+    </article>
+  </dialog>
+  <dialog id="viewer" aria-label="Увеличенное изображение">
+    <div class="viewerbar"><button id="zoom">Увеличить ещё</button><button id="unzoom">Закрыть ×</button></div>
+    <div id="pan"><img id="full" alt=""></div>
+  </dialog>
+</body>
+</html>
